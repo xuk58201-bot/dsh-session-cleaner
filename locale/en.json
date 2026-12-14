@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cleaner",
+    "description": "Permanently delete conversations and their session log files from the sidebar. Right-click a session, or open its … menu, and choose “Delete session…” to confirm permanent removal; choose “Clean up all sessions…” from a session or workspace … menu to select and delete many at once. This deletes the JSONL session log files on disk, not workspace folders or attachments. Hidden subagent and side conversations are deleted with their parent; if a hidden conversation is still in use, deletion is refused. Conversations opened since DeepSeek Harness started are in use and can only be deleted after a restart. Only the local owner can delete sessions. This plugin currently supports the default JSONL session storage, not SQLite."
+  }
+}
